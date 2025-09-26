@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom styles */
+.gradient-hero {
+  background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+}
